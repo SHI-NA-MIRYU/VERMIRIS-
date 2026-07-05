@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VERMIRIS | Arquivo 13</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #000000;
+        --text: #e6e6e6;
+        --accent: #7a0000;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(circle at 20% 20%, rgba(122, 0, 0, 0.09), transparent 32%),
+          radial-gradient(circle at 80% 80%, rgba(122, 0, 0, 0.06), transparent 35%),
+          var(--bg);
+        color: var(--text);
+        font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+        overflow-x: hidden;
+        padding: 2rem 1rem;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background: repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 4px);
+        opacity: 0.22;
+      }
+
+      .panel {
+        width: min(92vw, 820px);
+        padding: clamp(1.4rem, 4vw, 2.4rem);
+        border: 1px solid rgba(122, 0, 0, 0.5);
+        background: linear-gradient(135deg, rgba(10, 10, 10, 0.98), rgba(4, 4, 4, 0.95));
+        box-shadow: 0 0 65px rgba(122, 0, 0, 0.2);
+      }
+
+      .tag {
+        font-family: "Courier New", Courier, monospace;
+        color: rgba(230, 230, 230, 0.55);
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        font-size: 0.74rem;
+      }
+
+      h1 {
+        font-size: clamp(1.6rem, 3.8vw, 2.5rem);
+        letter-spacing: 0.28em;
+        text-transform: uppercase;
+        margin: 0.8rem 0 1rem;
+        color: rgba(230, 230, 230, 0.95);
+      }
+
+      p {
+        line-height: 1.85;
+        color: rgba(230, 230, 230, 0.84);
+      }
+
+      .redacted {
+        background: rgba(122, 0, 0, 0.32);
+        color: transparent;
+        text-shadow: none;
+        padding: 0 0.25rem;
+        user-select: none;
+      }
+
+      .quote {
+        margin-top: 1.4rem;
+        padding-left: 1rem;
+        border-left: 2px solid rgba(122, 0, 0, 0.65);
+        font-style: italic;
+        color: rgba(230, 230, 230, 0.72);
+      }
+
+      a {
+        display: inline-block;
+        margin-top: 1.5rem;
+        color: #e6e6e6;
+        border: 1px solid rgba(122, 0, 0, 0.5);
+        padding: 0.7rem 1rem;
+        text-decoration: none;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        font-family: "Courier New", Courier, monospace;
+        font-size: 0.8rem;
+      }
+
+      a:hover { background: rgba(122, 0, 0, 0.2); }
+    </style>
+  </head>
+  <body>
+    <main class="panel">
+      <div class="tag">Vermiris Database // Arquivo liberado</div>
+      <h1>Arquivo 01</h1>
+      <p>Registro localizado. O acesso foi concedido a uma instância restrita do sistema.</p>
+      <p>O nome <span class="redacted">Shinami</span> não foi encontrado em nenhum documento público. Apenas o silêncio permanece.</p>
+      <p>Antes de cada guerra, alguém jurava ter visto o mesmo símbolo: um olho vermelho dividido ao meio.</p>
+      <p class="quote">"Um vê. O outro copia. Ophakel apenas espera."</p>
+      <p>Volte ao terminal e teste os comandos <strong>files</strong>, <strong>open 001</strong>, <strong>ryu</strong>, <strong>kyatsu</strong> e <strong>pato</strong>.</p>
+      <a href="index.html">Retornar ao terminal</a>
+    </main>
+  </body>
+</html>
